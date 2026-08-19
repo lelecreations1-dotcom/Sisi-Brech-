@@ -1,0 +1,6 @@
+{
+  "name": "Sisi Brechó",
+  "description": "Moda que ganha novas histórias - Brechó feminino com peças selecionadas com história, estilo e cuidado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
